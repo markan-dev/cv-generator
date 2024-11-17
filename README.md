@@ -1,2 +1,2 @@
 # CVgenerator
- This is CV generator powered written in JS
+ This is CV generator written in JS

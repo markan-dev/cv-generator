@@ -4,6 +4,10 @@
 
 CVGenerator is a Curriculum Vitae generator written in JavaScript. It utilizes the [html2pdf](https://github.com/eKoopmans/html2pdf.js) library to create PDF outputs.
 
+> **You can view example CV [here](examples/cv.pdf).**
+
+![](examples/showcase.gif)
+
 ## Prerequisites
 
 - [browser-sync](https://browsersync.io/)

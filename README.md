@@ -6,7 +6,7 @@
 
 > **You can view example CV [here](examples/cv.pdf).**
 
-![](examples/showcase.gif)
+![showcase](examples/showcase.gif)
 
 ## Prerequisites
 

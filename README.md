@@ -6,6 +6,35 @@
 
 > **Note** You can view example CV [here](examples/cv.pdf).
 
+It uses custom [wrapper](script/ui_node.js) to manage `DOM` elements, e.g.:
+
+```JavaScript
+new UiNode({
+    tag: "button",
+    attributes: {
+        class: "animated next",
+        "data-title": "TITLE",
+    },
+    child_nodes: [
+        new UiNode({
+            tag: "span",
+            text_content: "VALUE",
+        }),
+    ],
+    listeners: {
+        click: clickHandler
+    },
+})
+```
+
+will poduce:
+
+```html
+<button class="animated-text" "data-title"="TITLE" onclick="clickHandler()">
+    <span>VALUE</span>
+<button>
+```
+
 ![showcase](examples/showcase.gif)
 
 ## Prerequisites

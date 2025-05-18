@@ -27,7 +27,7 @@ new UiNode({
 })
 ```
 
-will poduce:
+will produce:
 
 ```html
 <button class="animated-text" "data-title"="TITLE" onclick="clickHandler()">

@@ -1,7 +1,7 @@
 import { UiNode } from "./ui_node.js";
 
 function route(path_name) {
-	document.location.pathname = `CVGenerator/${path_name}`;
+	document.location.pathname = `/CVGenerator/${path_name}`;
 }
 
 function make_copy(object) {

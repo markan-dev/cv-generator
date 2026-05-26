@@ -1,10 +1,17 @@
-# CVGenerator
+# CV Generator
 
 ## Overview
 
-**CVGenerator** is a Curriculum Vitae generator written in `JavaScript`. It utilizes the [html2pdf](https://github.com/eKoopmans/html2pdf.js) library to create `PDF` outputs.
+![showcase](examples/showcase.gif)
 
-> **Note** You can view the example CV [here](examples/cv.pdf).
+> [!NOTE]
+> This project is hosted on <https://markan.codeberg.page/CVGenerator>.
+
+**CV Generator** is a Curriculum Vitae generator written in `JavaScript`. It
+utilizes the [html2pdf](https://github.com/eKoopmans/html2pdf.js) library to
+create `PDF` outputs.
+
+You can view the [example CV](examples/cv.pdf).
 
 It uses a custom [wrapper](script/ui_node.js) to manage `DOM` elements e.g.
 
@@ -35,8 +42,6 @@ will produce:
 <button>
 ```
 
-![showcase](examples/showcase.gif)
-
 ## Prerequisites
 
 - [browser-sync](https://browsersync.io/)
@@ -57,4 +62,5 @@ browser-sync start --server
 
 ## License
 
-This project is licensed under the `MIT` License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the `MIT` License. See the [LICENSE](LICENSE)
+file for details.

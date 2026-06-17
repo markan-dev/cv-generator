@@ -5,7 +5,7 @@
 ![showcase](examples/showcase.gif)
 
 > [!NOTE]
-> This project is hosted on <https://markan.codeberg.page/CVGenerator>.
+> This project is hosted on <https://markan.codeberg.page/cv-generator>.
 
 **CV Generator** is a Curriculum Vitae generator written in `JavaScript`. It
 utilizes the [html2pdf](https://github.com/eKoopmans/html2pdf.js) library to
